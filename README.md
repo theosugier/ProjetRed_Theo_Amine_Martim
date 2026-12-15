@@ -13,7 +13,7 @@ contre le gobelin d'entraînement. Tout se joue au clavier, dans le terminal.
 Il faut Go 1.21 ou plus. Aucune dépendance à installer.
 
 ```
-git clone https://github.com/YujinW3b/ProjetRed_Theo_Amine_Martim.git
+git clone https://github.com/theosugier/ProjetRed_Theo_Amine_Martim.git
 cd ProjetRed_Theo_Amine_Martim
 go run main.go
 ```
