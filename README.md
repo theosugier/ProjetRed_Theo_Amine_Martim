@@ -65,8 +65,8 @@ Les 22 tâches du sujet sont écrites. Deux d'entre elles, la Forge (`accessForg
 et l'équipement (`equiperItem`), sont codées mais pas encore reliées au menu : le code
 existe, un joueur ne peut pas encore y accéder.
 
-Missions bonus livrées : combat magique, mana, habillage ASCII. L'initiative est
-calculée par lignage mais ne pilote pas encore l'ordre des tours.
+Missions bonus livrées : combat magique, mana, habillage ASCII, expérience et
+montée de niveau. L'initiative est calculée par lignage mais ne pilote pas encore l'ordre des tours.
 
 ## L'équipe
 
@@ -75,4 +75,4 @@ calculée par lignage mais ne pilote pas encore l'ordre des tours.
 - Martim GALHARDO — structures Character et Equipment, fiche de recrue, gobelin
 
 Suivi des tâches sur Trello, une carte par tâche du sujet. Une branche et une pull
-request par tâche, relue par un autre membre avant fusion. 93 commits sur `main`.
+request par tâche, relue par un autre membre avant fusion.
