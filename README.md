@@ -27,6 +27,7 @@ Le menu principal est le camp. Chaque option est un lieu.
 [2] Ta besace
 [3] La tente du Régisseur
 [4] Le terrain d'exercice
+[5] La palissade
 [0] Quitter le camp
 ```
 
@@ -56,7 +57,7 @@ go.mod      module aubefer
 Un fichier par domaine, pour éviter que deux personnes travaillent au même endroit :
 `game.go`, `menu.go`, `creation.go`, `character.go`, `inventory.go`, `items.go`,
 `merchant.go`, `blacksmith.go`, `equipment.go`, `combat.go`, `monster.go`,
-`ascii.go`, `display.go`.
+`ascii.go`, `display.go`, `pallissade.go`.
 
 ## État du jeu
 
